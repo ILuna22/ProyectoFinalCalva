@@ -1,0 +1,3 @@
+1.Agrega librerías de Lib
+2.Agrega librerías 3d de j3d y en bin agrega el dll a la ruta bin del jdk
+3.No sirve la encuesta porque he olvidado donde esta el archivo sql y me da flojera hacerlo
